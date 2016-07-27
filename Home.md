@@ -1,5 +1,5 @@
 # Welcome to the skysail-webconsole wiki!
 
-# Screenshot
+# Screenshots
 
-![screenshot](http://jenkins.twentyeleven.de/job/skysail-webconsole/ws/webconsole/etc/docs/screenshot.png)
+![screenshot bundles package dependencies](http://jenkins.twentyeleven.de/job/skysail-webconsole/ws/webconsole/etc/docs/webconsole.bundles.pkgDep.png)
